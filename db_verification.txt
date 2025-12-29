@@ -1,0 +1,23 @@
+Initialising login role...
+Connecting to remote database...
+
+  
+   Name                    | Table size | Index size | Total size | Estimated row count | Seq scans 
+  -------------------------|------------|------------|------------|---------------------|-----------
+   public.scoring_rules    | 16 kB      | 16 kB      | 32 kB      | 0                   | 0         
+   public.tasks            | 16 kB      | 16 kB      | 32 kB      | 4                   | 1         
+   public.anti_cheat_flags | 8192 bytes | 16 kB      | 24 kB      | 0                   | 2         
+   public.profiles         | 8192 bytes | 16 kB      | 24 kB      | 0                   | 0         
+   public.users            | 8192 bytes | 16 kB      | 24 kB      | 0                   | 2         
+   public.user_tasks       | 8192 bytes | 16 kB      | 24 kB      | 0                   | 2         
+   public.transactions     | 8192 bytes | 16 kB      | 24 kB      | 0                   | 2         
+   public.withdrawals      | 8192 bytes | 16 kB      | 24 kB      | 0                   | 2         
+   public.admins           | 8192 bytes | 16 kB      | 24 kB      | 0                   | 2         
+   public.notifications    | 8192 bytes | 8192 bytes | 16 kB      | 0                   | 1         
+   public.balances         | 8192 bytes | 8192 bytes | 16 kB      | 0                   | 1         
+   public.audit_logs       | 8192 bytes | 8192 bytes | 16 kB      | 0                   | 0         
+   public.admin_notes      | 8192 bytes | 8192 bytes | 16 kB      | 0                   | 0         
+   public.referrals        | 0 bytes    | 16 kB      | 16 kB      | 0                   | 2         
+   public.admin_logs       | 8192 bytes | 8192 bytes | 16 kB      | 0                   | 1         
+   public.actions          | 8192 bytes | 8192 bytes | 16 kB      | 0                   | 0         
+

@@ -1,0 +1,475 @@
+open supabase\.temp\profile: The system cannot find the file specified.
+Loading project ref from file: supabase\.temp\project-ref
+Using connection pooler: postgresql://postgres.emncrcxmrttdrkojbtci@aws-1-eu-west-1.pooler.supabase.com:5432/postgres
+Initialising login role...
+Using access token for profile: supabase
+Supabase CLI 2.70.5
+Using profile: supabase (supabase.co)
+Connecting to remote database...
+2025/12/27 21:51:51 PG Send: {"Type":"StartupMessage","ProtocolVersion":196608,"Parameters":{"database":"postgres","user":"cli_login_postgres.emncrcxmrttdrkojbtci"}}
+2025/12/27 21:51:51 PG Recv: {"Type":"AuthenticationSASL","AuthMechanisms":["SCRAM-SHA-256"]}
+2025/12/27 21:51:51 PG Send: {"Type":"SASLInitialResponse","AuthMechanism":"SCRAM-SHA-256","Data":"n,,n=,r=r5DMHOzDaPeTni2i7oB0b4q2"}
+2025/12/27 21:51:51 PG Recv: {"Type":"AuthenticationSASLContinue","Data":"r=r5DMHOzDaPeTni2i7oB0b4q2RUZDVTlZR1dMUDNvbG1xR05INXZiOUFtdGJKSA==,s=KmobasmpaGLrSPGXZ0R8kg==,i=4096"}
+2025/12/27 21:51:51 PG Send: {"Type":"SASLResponse","Data":"c=biws,r=r5DMHOzDaPeTni2i7oB0b4q2RUZDVTlZR1dMUDNvbG1xR05INXZiOUFtdGJKSA==,p=npAUxG+6bG1MXn5N0I72/x39uUiRnH2sMniH2oIV14c="}
+2025/12/27 21:51:51 PG Recv: {"Type":"AuthenticationSASLFinal","Data":"v=bsRMoQEHUiluBStVjAF9C96DTmTWkFEKOOM3hd6axlU="}
+2025/12/27 21:51:51 PG Recv: {"Type":"AuthenticationOK"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"DateStyle","Value":"ISO, MDY"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"IntervalStyle","Value":"postgres"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"TimeZone","Value":"UTC"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"application_name","Value":"Supavisor"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"client_encoding","Value":"UTF8"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"default_transaction_read_only","Value":"off"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"in_hot_standby","Value":"off"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"integer_datetimes","Value":"on"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"is_superuser","Value":"off"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"scram_iterations","Value":"4096"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"server_encoding","Value":"UTF8"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"server_version","Value":"17.6"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"session_authorization","Value":"cli_login_postgres"}
+2025/12/27 21:51:51 PG Recv: {"Type":"ParameterStatus","Name":"standard_conforming_strings","Value":"on"}
+2025/12/27 21:51:51 PG Recv: {"Type":"BackendKeyData","ProcessID":43795886,"SecretKey":3643739105}
+2025/12/27 21:51:51 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 21:51:51 PG Send: {"Type":"Query","String":"SET SESSION ROLE postgres"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"SET"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"lrupsc_1_0","Query":"SELECT version FROM supabase_migrations.schema_migrations ORDER BY version","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"S","Name":"lrupsc_1_0"}
+2025/12/27 21:51:52 PG Send: {"Type":"Sync"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParameterDescription","ParameterOIDs":[]}
+2025/12/27 21:51:52 PG Recv: {"Type":"RowDescription","Fields":[{"Name":"version","TableOID":25467,"TableAttributeNumber":1,"DataTypeOID":25,"DataTypeSize":-1,"TypeModifier":-1,"Format":0}]}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"lrupsc_1_0","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[0]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Sync"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"RowDescription","Fields":[{"Name":"version","TableOID":25467,"TableAttributeNumber":1,"DataTypeOID":25,"DataTypeSize":-1,"TypeModifier":-1,"Format":0}]}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"SELECT 0"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Do you want to push these migrations to the remote database?
+ ΓÇó 20250101000000_vortex_schema.sql
+ ΓÇó 20251227213600_initial_schema.sql
+
+ [Y/n] y
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"SET lock_timeout = '4s'","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"CREATE SCHEMA IF NOT EXISTS supabase_migrations","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"CREATE TABLE IF NOT EXISTS supabase_migrations.schema_migrations (version text NOT NULL PRIMARY KEY)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"ALTER TABLE supabase_migrations.schema_migrations ADD COLUMN IF NOT EXISTS statements text[]","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"ALTER TABLE supabase_migrations.schema_migrations ADD COLUMN IF NOT EXISTS name text","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Sync"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"SET"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42P06","Message":"schema \"supabase_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"schemacmds.c","Line":132,"Routine":"CreateSchemaCommand","UnknownFields":null}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE SCHEMA"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42P07","Message":"relation \"schema_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"parse_utilcmd.c","Line":207,"Routine":"transformCreateStmt","UnknownFields":null}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42701","Message":"column \"statements\" of relation \"schema_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"tablecmds.c","Line":7471,"Routine":"check_for_column_name_collision","UnknownFields":null}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42701","Message":"column \"name\" of relation \"schema_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"tablecmds.c","Line":7471,"Routine":"check_for_column_name_collision","UnknownFields":null}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Applying migration 20250101000000_vortex_schema.sql...
+2025/12/27 21:51:52 PG Send: {"Type":"Query","String":"RESET ALL"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"RESET"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Enable UUID extension\r\ncreate extension if not exists \"uuid-ossp\"","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 1. USERS Table\r\ncreate table public.users (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  telegram_id bigint unique not null,\r\n  username text,\r\n  first_name text,\r\n  language_code text,\r\n  is_premium boolean default false,\r\n  wallet_address text,\r\n  is_banned boolean default false,\r\n  \r\n  -- Game State\r\n  balance numeric default 0,\r\n  energy numeric default 1000,\r\n  max_energy numeric default 1000,\r\n  mining_active boolean default false,\r\n  mining_end_time bigint default 0,\r\n  claimable_amount numeric default 0,\r\n  last_mining_sync bigint default extract(epoch from now()),\r\n  \r\n  -- VIP / Status\r\n  vip_status text default 'NONE', -- 'HARVESTER', 'COUNCIL', etc.\r\n  vip_expires_at bigint, -- Null for lifetime\r\n  level integer default 1,\r\n  \r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null,\r\n  updated_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 2. REFERRALS Table\r\ncreate table public.referrals (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  referrer_id uuid references public.users(id) on delete cascade,\r\n  referee_id uuid references public.users(id) on delete cascade unique, -- One user can only be referred once\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 3. TASKS Table (Definitions)\r\ncreate table public.tasks (\r\n  id text primary key, -- 'daily_login', 'twitter_follow'\r\n  title text not null,\r\n  reward numeric not null,\r\n  type text not null, -- 'SOCIAL', 'DAILY', 'PARTNER'\r\n  icon_url text,\r\n  action_url text,\r\n  is_active boolean default true\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 4. USER_TASKS (Completion Tracking)\r\ncreate table public.user_tasks (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  user_id uuid references public.users(id) on delete cascade,\r\n  task_id text references public.tasks(id),\r\n  completed_at timestamp with time zone default timezone('utc'::text, now()) not null,\r\n  unique(user_id, task_id) -- User can only complete one-time tasks once\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 5. TRANSACTIONS (Audit Log)\r\ncreate table public.transactions (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  user_id uuid references public.users(id) on delete cascade,\r\n  amount numeric not null, -- Positive (earn) or Negative (spend)\r\n  currency text default 'FROST', -- 'FROST', 'TON'\r\n  type text not null, -- 'MINING', 'TASK', 'SHOP', 'REFERRAL', 'DAILY', 'PURCHASE'\r\n  metadata jsonb, -- Store extra info like item_id, tx_hash\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 6. RPC: Find or Create User\r\n-- This function handles the \"upsert\" logic safely\r\ncreate or replace function public.find_or_create_user(\r\n  p_telegram_id bigint,\r\n  p_username text default null,\r\n  p_first_name text default null,\r\n  p_referrer_id uuid default null\r\n) returns jsonb as $$\r\ndeclare\r\n  v_user_id uuid;\r\n  v_user_data jsonb;\r\nbegin\r\n  -- Try to find user\r\n  select id into v_user_id from public.users where telegram_id = p_telegram_id;\r\n  \r\n  if v_user_id is null then\r\n    -- Create new user\r\n    insert into public.users (telegram_id, username, first_name)\r\n    values (p_telegram_id, p_username, p_first_name)\r\n    returning id into v_user_id;\r\n    \r\n    -- Handle Referral if exists\r\n    if p_referrer_id is not null and p_referrer_id != v_user_id then\r\n        insert into public.referrals (referrer_id, referee_id)\r\n        values (p_referrer_id, v_user_id)\r\n        on conflict do nothing;\r\n        \r\n        -- Bonus for Referrer\r\n        insert into public.transactions (user_id, amount, type, metadata)\r\n        values (p_referrer_id, 2500, 'REFERRAL', jsonb_build_object('referee', v_user_id));\r\n        \r\n        update public.users set balance = balance + 2500 where id = p_referrer_id;\r\n    end if;\r\n  else\r\n    -- Update existing user metadata\r\n    update public.users \r\n    set username = coalesce(p_username, username),\r\n        first_name = coalesce(p_first_name, first_name),\r\n        updated_at = now()\r\n    where id = v_user_id;\r\n  end if;\r\n  \r\n  -- Return full user object\r\n  select to_jsonb(u.*) into v_user_data from public.users u where id = v_user_id;\r\n  return v_user_data;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 9. RPC: Complete Task\r\ncreate or replace function public.complete_task(p_user_id uuid, p_task_id text)\r\nreturns jsonb as $$\r\ndeclare\r\n  v_reward numeric;\r\n  v_user_data jsonb;\r\nbegin\r\n  -- Check if already completed\r\n  if exists (select 1 from public.user_tasks where user_id = p_user_id and task_id = p_task_id) then\r\n    raise exception 'Task already completed';\r\n  end if;\r\n\r\n  -- Get reward\r\n  select reward into v_reward from public.tasks where id = p_task_id;\r\n  \r\n  -- Record completion\r\n  insert into public.user_tasks (user_id, task_id)\r\n  values (p_user_id, p_task_id);\r\n  \r\n  -- Pay reward\r\n  update public.users\r\n  set balance = balance + v_reward\r\n  where id = p_user_id;\r\n  \r\n  -- Audit log\r\n  insert into public.transactions (user_id, amount, type, metadata)\r\n  values (p_user_id, v_reward, 'TASK', jsonb_build_object('task_id', p_task_id));\r\n\r\n  select to_jsonb(u.*) into v_user_data from public.users u where id = p_user_id;\r\n  return v_user_data;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 7. RPC: Start Mining\r\ncreate or replace function public.start_mining(p_user_id uuid)\r\nreturns jsonb as $$\r\ndeclare\r\n  v_user_data jsonb;\r\nbegin\r\n  update public.users\r\n  set mining_active = true,\r\n  mining_end_time = (extract(epoch from now())::bigint + (4 * 60 * 60)), -- 4 hours\r\n  claimable_amount = 0,\r\n  last_mining_sync = extract(epoch from now())::bigint\r\n  where id = p_user_id and mining_active = false;\r\n  \r\n  select to_jsonb(u.*) into v_user_data from public.users u where id = p_user_id;\r\n  return v_user_data;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 8. RPC: Claim Mining\r\ncreate or replace function public.claim_mining(p_user_id uuid)\r\nreturns jsonb as $$\r\ndeclare\r\n  v_user_data jsonb;\r\n  v_claimable numeric;\r\n  v_mining_end bigint;\r\n  v_last_sync bigint;\r\n  v_now bigint;\r\n  v_rate numeric := 2.5; -- Frost per second\r\nbegin\r\n  v_now := extract(epoch from now())::bigint;\r\n  \r\n  select mining_end_time, last_mining_sync \r\n  into v_mining_end, v_last_sync \r\n  from public.users where id = p_user_id;\r\n\r\n  -- Calculate max claimable based on actual time elapsed since last sync or start\r\n  -- Limited by the mining end time\r\n  v_claimable := (least(v_now, v_mining_end) - v_last_sync) * v_rate;\r\n  \r\n  if v_claimable \u003c 0 then v_claimable := 0; end if;\r\n\r\n  update public.users\r\n  set balance = balance + v_claimable,\r\n  mining_active = false,\r\n  claimable_amount = 0,\r\n  last_mining_sync = v_now\r\n  where id = p_user_id;\r\n  \r\n  -- Record transaction\r\n  insert into public.transactions (user_id, amount, type, metadata)\r\n  values (p_user_id, v_claimable, 'MINING', jsonb_build_object('duration', v_now - v_last_sync));\r\n\r\n  select to_jsonb(u.*) into v_user_data from public.users u where id = p_user_id;\r\n  return v_user_data;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 10. NOTIFICATIONS Table\r\ncreate table public.notifications (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  user_id uuid references public.users(id) on delete cascade,\r\n  type text not null, -- 'REWARD', 'VIP', 'SYSTEM', 'SOCIAL'\r\n  title text not null,\r\n  message text not null,\r\n  is_read boolean default false,\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Function to create notification\r\ncreate or replace function public.create_notification(\r\n  p_user_id uuid,\r\n  p_type text,\r\n  p_title text,\r\n  p_message text\r\n) returns void as $$\r\nbegin\r\n  insert into public.notifications (user_id, type, title, message)\r\n  values (p_user_id, p_type, p_title, p_message);\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Trigger: Notify on Transaction\r\ncreate or replace function public.on_transaction_created()\r\nreturns trigger as $$\r\nbegin\r\n  if NEW.amount \u003e 0 then\r\n    perform public.create_notification(\r\n      NEW.user_id,\r\n      'REWARD',\r\n      'Frost Received',\r\n      'You received ' || NEW.amount || ' Frost from ' || NEW.type\r\n    );\r\n  end if;\r\n  return NEW;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"create trigger tr_on_transaction\r\nafter insert on public.transactions\r\nfor each row execute function public.on_transaction_created()","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Trigger: Notify on VIP Change\r\ncreate or replace function public.on_vip_updated()\r\nreturns trigger as $$\r\nbegin\r\n  if NEW.vip_status != OLD.vip_status then\r\n    perform public.create_notification(\r\n      NEW.id,\r\n      'VIP',\r\n      'Status Updated',\r\n      'Your status is now: ' || NEW.vip_status\r\n    );\r\n  end if;\r\n  return NEW;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"create trigger tr_on_vip_update\r\nafter update of vip_status on public.users\r\nfor each row execute function public.on_vip_updated()","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 11. RPC: Buy VIP\r\ncreate or replace function public.buy_vip(p_user_id uuid, p_item_id text, p_tx_hash text)\r\nreturns void as $$\r\ndeclare\r\n  v_status text;\r\n  v_expires bigint;\r\nbegin\r\n  -- Logic to map item_id to status\r\n  if p_item_id = 'vip_status_life' then\r\n    v_status := 'SINGULARITY';\r\n    v_expires := null;\r\n  elsif p_item_id = 'vip_harvester_7d' then\r\n    v_status := 'HARVESTER';\r\n    v_expires := (extract(epoch from now())::bigint + (7 * 24 * 60 * 60));\r\n  elsif p_item_id = 'vip_council_seat' then\r\n    v_status := 'COUNCIL';\r\n    v_expires := null;\r\n  else\r\n    v_status := 'BASIC';\r\n    v_expires := (extract(epoch from now())::bigint + (24 * 60 * 60));\r\n  end if;\r\n\r\n  update public.users\r\n  set vip_status = v_status,\r\n  vip_expires_at = v_expires\r\n  where id = p_user_id;\r\n\r\n  -- Record transaction\r\n  insert into public.transactions (user_id, amount, type, metadata)\r\n  values (p_user_id, 0, 'SHOP', jsonb_build_object('item_id', p_item_id, 'tx_hash', p_tx_hash));\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- SEED DATA: Tasks\r\ninsert into public.tasks (id, title, reward, type, icon_url, action_url) values\r\n('daily_checkin', 'Daily Protocol Sync', 1000, 'DAILY', 'calendar_icon', null),\r\n('twitter_follow', 'Follow Command', 2500, 'SOCIAL', 'twitter_icon', 'https://twitter.com/void_solstice'),\r\n('join_channel', 'Join The Core', 5000, 'SOCIAL', 'telegram_icon', 'https://t.me/void_solstice'),\r\n('connect_wallet', 'Link Quantum Wallet', 10000, 'PARTNER', 'wallet_icon', null)\r\non conflict (id) do nothing","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 12. RPC: Tap (Active Mining)\r\ncreate or replace function public.tap(p_user_id uuid, p_count integer)\r\nreturns jsonb as $$\r\ndeclare\r\n  v_user_data jsonb;\r\n  v_energy_cost numeric := 2; -- Cost per tap\r\n  v_reward numeric := 1;     -- Reward per tap\r\n  v_total_cost numeric;\r\n  v_total_reward numeric;\r\nbegin\r\n  -- Validate Input\r\n  if p_count \u003c 1 or p_count \u003e 50 then\r\n    raise exception 'Invalid tap count';\r\n  end if;\r\n\r\n  v_total_cost := p_count * v_energy_cost;\r\n  v_total_reward := p_count * v_reward;\r\n\r\n  -- Check Energy\r\n  if not exists (select 1 from public.users where id = p_user_id and energy \u003e= v_total_cost) then\r\n    raise exception 'Insufficient energy';\r\n  end if;\r\n\r\n  -- Update User\r\n  update public.users\r\n  set energy = energy - v_total_cost,\r\n  balance = balance + v_total_reward\r\n  where id = p_user_id;\r\n\r\n  -- Return updated user\r\n  select to_jsonb(u.*) into v_user_data from public.users u where id = p_user_id;\r\n  return v_user_data;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"INSERT INTO supabase_migrations.schema_migrations(version, name, statements) VALUES($1, $2, $3)","ParameterOIDs":[25,25,1009]}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":[0,0,1],"Parameters":[{"text":"20250101000000"},{"text":"vortex_schema"},{"binary":"0000000100000000000000190000001300000001000000442d2d20456e61626c65205555494420657874656e73696f6e0d0a63726561746520657874656e73696f6e206966206e6f74206578697374732022757569642d6f73737022000003b12d2d20312e205553455253205461626c650d0a637265617465207461626c65207075626c69632e757365727320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a202074656c656772616d5f696420626967696e7420756e69717565206e6f74206e756c6c2c0d0a2020757365726e616d6520746578742c0d0a202066697273745f6e616d6520746578742c0d0a20206c616e67756167655f636f646520746578742c0d0a202069735f7072656d69756d20626f6f6c65616e2064656661756c742066616c73652c0d0a202077616c6c65745f6164647265737320746578742c0d0a202069735f62616e6e656420626f6f6c65616e2064656661756c742066616c73652c0d0a20200d0a20202d2d2047616d652053746174650d0a202062616c616e6365206e756d657269632064656661756c7420302c0d0a2020656e65726779206e756d657269632064656661756c7420313030302c0d0a20206d61785f656e65726779206e756d657269632064656661756c7420313030302c0d0a20206d696e696e675f61637469766520626f6f6c65616e2064656661756c742066616c73652c0d0a20206d696e696e675f656e645f74696d6520626967696e742064656661756c7420302c0d0a2020636c61696d61626c655f616d6f756e74206e756d657269632064656661756c7420302c0d0a20206c6173745f6d696e696e675f73796e6320626967696e742064656661756c7420657874726163742865706f63682066726f6d206e6f772829292c0d0a20200d0a20202d2d20564950202f205374617475730d0a20207669705f73746174757320746578742064656661756c7420274e4f4e45272c202d2d2027484152564553544552272c2027434f554e43494c272c206574632e0d0a20207669705f657870697265735f617420626967696e742c202d2d204e756c6c20666f72206c69666574696d650d0a20206c6576656c20696e74656765722064656661756c7420312c0d0a20200d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c2c0d0a2020757064617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a290000017e2d2d20322e20524546455252414c53205461626c650d0a637265617465207461626c65207075626c69632e726566657272616c7320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a202072656665727265725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a2020726566657265655f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c657465206361736361646520756e697175652c202d2d204f6e6520757365722063616e206f6e6c79206265207265666572726564206f6e63650d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a290000012d2d2d20332e205441534b53205461626c652028446566696e6974696f6e73290d0a637265617465207461626c65207075626c69632e7461736b7320280d0a202069642074657874207072696d617279206b65792c202d2d20276461696c795f6c6f67696e272c2027747769747465725f666f6c6c6f77270d0a20207469746c652074657874206e6f74206e756c6c2c0d0a2020726577617264206e756d65726963206e6f74206e756c6c2c0d0a2020747970652074657874206e6f74206e756c6c2c202d2d2027534f4349414c272c20274441494c59272c2027504152544e4552270d0a202069636f6e5f75726c20746578742c0d0a2020616374696f6e5f75726c20746578742c0d0a202069735f61637469766520626f6f6c65616e2064656661756c7420747275650d0a29000001972d2d20342e20555345525f5441534b532028436f6d706c6574696f6e20547261636b696e67290d0a637265617465207461626c65207075626c69632e757365725f7461736b7320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a2020757365725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a20207461736b5f69642074657874207265666572656e636573207075626c69632e7461736b73286964292c0d0a2020636f6d706c657465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c2c0d0a2020756e6971756528757365725f69642c207461736b5f696429202d2d20557365722063616e206f6e6c7920636f6d706c657465206f6e652d74696d65207461736b73206f6e63650d0a290000021f2d2d20352e205452414e53414354494f4e5320284175646974204c6f67290d0a637265617465207461626c65207075626c69632e7472616e73616374696f6e7320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a2020757365725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a2020616d6f756e74206e756d65726963206e6f74206e756c6c2c202d2d20506f73697469766520286561726e29206f72204e6567617469766520287370656e64290d0a202063757272656e637920746578742064656661756c74202746524f5354272c202d2d202746524f5354272c2027544f4e270d0a2020747970652074657874206e6f74206e756c6c2c202d2d20274d494e494e47272c20275441534b272c202753484f50272c2027524546455252414c272c20274441494c59272c20275055524348415345270d0a20206d65746164617461206a736f6e622c202d2d2053746f726520657874726120696e666f206c696b65206974656d5f69642c2074785f686173680d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a290000067b2d2d20362e205250433a2046696e64206f722043726561746520557365720d0a2d2d20546869732066756e6374696f6e2068616e646c657320746865202275707365727422206c6f67696320736166656c790d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e66696e645f6f725f6372656174655f75736572280d0a2020705f74656c656772616d5f696420626967696e742c0d0a2020705f757365726e616d6520746578742064656661756c74206e756c6c2c0d0a2020705f66697273745f6e616d6520746578742064656661756c74206e756c6c2c0d0a2020705f72656665727265725f696420757569642064656661756c74206e756c6c0d0a292072657475726e73206a736f6e622061732024240d0a6465636c6172650d0a2020765f757365725f696420757569643b0d0a2020765f757365725f64617461206a736f6e623b0d0a626567696e0d0a20202d2d2054727920746f2066696e6420757365720d0a202073656c65637420696420696e746f20765f757365725f69642066726f6d207075626c69632e75736572732077686572652074656c656772616d5f6964203d20705f74656c656772616d5f69643b0d0a20200d0a2020696620765f757365725f6964206973206e756c6c207468656e0d0a202020202d2d20437265617465206e657720757365720d0a20202020696e7365727420696e746f207075626c69632e7573657273202874656c656772616d5f69642c20757365726e616d652c2066697273745f6e616d65290d0a2020202076616c7565732028705f74656c656772616d5f69642c20705f757365726e616d652c20705f66697273745f6e616d65290d0a2020202072657475726e696e6720696420696e746f20765f757365725f69643b0d0a202020200d0a202020202d2d2048616e646c6520526566657272616c206966206578697374730d0a20202020696620705f72656665727265725f6964206973206e6f74206e756c6c20616e6420705f72656665727265725f696420213d20765f757365725f6964207468656e0d0a2020202020202020696e7365727420696e746f207075626c69632e726566657272616c73202872656665727265725f69642c20726566657265655f6964290d0a202020202020202076616c7565732028705f72656665727265725f69642c20765f757365725f6964290d0a20202020202020206f6e20636f6e666c69637420646f206e6f7468696e673b0d0a20202020202020200d0a20202020202020202d2d20426f6e757320666f722052656665727265720d0a2020202020202020696e7365727420696e746f207075626c69632e7472616e73616374696f6e732028757365725f69642c20616d6f756e742c20747970652c206d65746164617461290d0a202020202020202076616c7565732028705f72656665727265725f69642c20323530302c2027524546455252414c272c206a736f6e625f6275696c645f6f626a656374282772656665726565272c20765f757365725f696429293b0d0a20202020202020200d0a2020202020202020757064617465207075626c69632e7573657273207365742062616c616e6365203d2062616c616e6365202b2032353030207768657265206964203d20705f72656665727265725f69643b0d0a20202020656e642069663b0d0a2020656c73650d0a202020202d2d20557064617465206578697374696e672075736572206d657461646174610d0a20202020757064617465207075626c69632e7573657273200d0a2020202073657420757365726e616d65203d20636f616c6573636528705f757365726e616d652c20757365726e616d65292c0d0a202020202020202066697273745f6e616d65203d20636f616c6573636528705f66697273745f6e616d652c2066697273745f6e616d65292c0d0a2020202020202020757064617465645f6174203d206e6f7728290d0a202020207768657265206964203d20765f757365725f69643b0d0a2020656e642069663b0d0a20200d0a20202d2d2052657475726e2066756c6c2075736572206f626a6563740d0a202073656c65637420746f5f6a736f6e6228752e2a2920696e746f20765f757365725f646174612066726f6d207075626c69632e75736572732075207768657265206964203d20765f757365725f69643b0d0a202072657475726e20765f757365725f646174613b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572000003f32d2d20392e205250433a20436f6d706c657465205461736b0d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e636f6d706c6574655f7461736b28705f757365725f696420757569642c20705f7461736b5f69642074657874290d0a72657475726e73206a736f6e622061732024240d0a6465636c6172650d0a2020765f726577617264206e756d657269633b0d0a2020765f757365725f64617461206a736f6e623b0d0a626567696e0d0a20202d2d20436865636b20696620616c726561647920636f6d706c657465640d0a2020696620657869737473202873656c65637420312066726f6d207075626c69632e757365725f7461736b7320776865726520757365725f6964203d20705f757365725f696420616e64207461736b5f6964203d20705f7461736b5f696429207468656e0d0a20202020726169736520657863657074696f6e20275461736b20616c726561647920636f6d706c65746564273b0d0a2020656e642069663b0d0a0d0a20202d2d20476574207265776172640d0a202073656c6563742072657761726420696e746f20765f7265776172642066726f6d207075626c69632e7461736b73207768657265206964203d20705f7461736b5f69643b0d0a20200d0a20202d2d205265636f726420636f6d706c6574696f6e0d0a2020696e7365727420696e746f207075626c69632e757365725f7461736b732028757365725f69642c207461736b5f6964290d0a202076616c7565732028705f757365725f69642c20705f7461736b5f6964293b0d0a20200d0a20202d2d20506179207265776172640d0a2020757064617465207075626c69632e75736572730d0a20207365742062616c616e6365203d2062616c616e6365202b20765f7265776172640d0a20207768657265206964203d20705f757365725f69643b0d0a20200d0a20202d2d204175646974206c6f670d0a2020696e7365727420696e746f207075626c69632e7472616e73616374696f6e732028757365725f69642c20616d6f756e742c20747970652c206d65746164617461290d0a202076616c7565732028705f757365725f69642c20765f7265776172642c20275441534b272c206a736f6e625f6275696c645f6f626a65637428277461736b5f6964272c20705f7461736b5f696429293b0d0a0d0a202073656c65637420746f5f6a736f6e6228752e2a2920696e746f20765f757365725f646174612066726f6d207075626c69632e75736572732075207768657265206964203d20705f757365725f69643b0d0a202072657475726e20765f757365725f646174613b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572000002392d2d20372e205250433a205374617274204d696e696e670d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e73746172745f6d696e696e6728705f757365725f69642075756964290d0a72657475726e73206a736f6e622061732024240d0a6465636c6172650d0a2020765f757365725f64617461206a736f6e623b0d0a626567696e0d0a2020757064617465207075626c69632e75736572730d0a2020736574206d696e696e675f616374697665203d20747275652c0d0a20206d696e696e675f656e645f74696d65203d2028657874726163742865706f63682066726f6d206e6f772829293a3a626967696e74202b202834202a203630202a20363029292c202d2d203420686f7572730d0a2020636c61696d61626c655f616d6f756e74203d20302c0d0a20206c6173745f6d696e696e675f73796e63203d20657874726163742865706f63682066726f6d206e6f772829293a3a626967696e740d0a20207768657265206964203d20705f757365725f696420616e64206d696e696e675f616374697665203d2066616c73653b0d0a20200d0a202073656c65637420746f5f6a736f6e6228752e2a2920696e746f20765f757365725f646174612066726f6d207075626c69632e75736572732075207768657265206964203d20705f757365725f69643b0d0a202072657475726e20765f757365725f646174613b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572000004c72d2d20382e205250433a20436c61696d204d696e696e670d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e636c61696d5f6d696e696e6728705f757365725f69642075756964290d0a72657475726e73206a736f6e622061732024240d0a6465636c6172650d0a2020765f757365725f64617461206a736f6e623b0d0a2020765f636c61696d61626c65206e756d657269633b0d0a2020765f6d696e696e675f656e6420626967696e743b0d0a2020765f6c6173745f73796e6320626967696e743b0d0a2020765f6e6f7720626967696e743b0d0a2020765f72617465206e756d65726963203a3d20322e353b202d2d2046726f737420706572207365636f6e640d0a626567696e0d0a2020765f6e6f77203a3d20657874726163742865706f63682066726f6d206e6f772829293a3a626967696e743b0d0a20200d0a202073656c656374206d696e696e675f656e645f74696d652c206c6173745f6d696e696e675f73796e63200d0a2020696e746f20765f6d696e696e675f656e642c20765f6c6173745f73796e63200d0a202066726f6d207075626c69632e7573657273207768657265206964203d20705f757365725f69643b0d0a0d0a20202d2d2043616c63756c617465206d617820636c61696d61626c65206261736564206f6e2061637475616c2074696d6520656c61707365642073696e6365206c6173742073796e63206f722073746172740d0a20202d2d204c696d6974656420627920746865206d696e696e6720656e642074696d650d0a2020765f636c61696d61626c65203a3d20286c6561737428765f6e6f772c20765f6d696e696e675f656e6429202d20765f6c6173745f73796e6329202a20765f726174653b0d0a20200d0a2020696620765f636c61696d61626c65203c2030207468656e20765f636c61696d61626c65203a3d20303b20656e642069663b0d0a0d0a2020757064617465207075626c69632e75736572730d0a20207365742062616c616e6365203d2062616c616e6365202b20765f636c61696d61626c652c0d0a20206d696e696e675f616374697665203d2066616c73652c0d0a2020636c61696d61626c655f616d6f756e74203d20302c0d0a20206c6173745f6d696e696e675f73796e63203d20765f6e6f770d0a20207768657265206964203d20705f757365725f69643b0d0a20200d0a20202d2d205265636f7264207472616e73616374696f6e0d0a2020696e7365727420696e746f207075626c69632e7472616e73616374696f6e732028757365725f69642c20616d6f756e742c20747970652c206d65746164617461290d0a202076616c7565732028705f757365725f69642c20765f636c61696d61626c652c20274d494e494e47272c206a736f6e625f6275696c645f6f626a65637428276475726174696f6e272c20765f6e6f77202d20765f6c6173745f73796e6329293b0d0a0d0a202073656c65637420746f5f6a736f6e6228752e2a2920696e746f20765f757365725f646174612066726f6d207075626c69632e75736572732075207768657265206964203d20705f757365725f69643b0d0a202072657475726e20765f757365725f646174613b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572000001a62d2d2031302e204e4f54494649434154494f4e53205461626c650d0a637265617465207461626c65207075626c69632e6e6f74696669636174696f6e7320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a2020757365725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a2020747970652074657874206e6f74206e756c6c2c202d2d2027524557415244272c2027564950272c202753595354454d272c2027534f4349414c270d0a20207469746c652074657874206e6f74206e756c6c2c0d0a20206d6573736167652074657874206e6f74206e756c6c2c0d0a202069735f7265616420626f6f6c65616e2064656661756c742066616c73652c0d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a29000001602d2d2046756e6374696f6e20746f20637265617465206e6f74696669636174696f6e0d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e6372656174655f6e6f74696669636174696f6e280d0a2020705f757365725f696420757569642c0d0a2020705f7479706520746578742c0d0a2020705f7469746c6520746578742c0d0a2020705f6d65737361676520746578740d0a292072657475726e7320766f69642061732024240d0a626567696e0d0a2020696e7365727420696e746f207075626c69632e6e6f74696669636174696f6e732028757365725f69642c20747970652c207469746c652c206d657373616765290d0a202076616c7565732028705f757365725f69642c20705f747970652c20705f7469746c652c20705f6d657373616765293b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e65720000018d2d2d20547269676765723a204e6f74696679206f6e205472616e73616374696f6e0d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e6f6e5f7472616e73616374696f6e5f6372656174656428290d0a72657475726e7320747269676765722061732024240d0a626567696e0d0a20206966204e45572e616d6f756e74203e2030207468656e0d0a20202020706572666f726d207075626c69632e6372656174655f6e6f74696669636174696f6e280d0a2020202020204e45572e757365725f69642c0d0a20202020202027524557415244272c0d0a2020202020202746726f7374205265636569766564272c0d0a20202020202027596f752072656365697665642027207c7c204e45572e616d6f756e74207c7c20272046726f73742066726f6d2027207c7c204e45572e747970650d0a20202020293b0d0a2020656e642069663b0d0a202072657475726e204e45573b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e65720000008463726561746520747269676765722074725f6f6e5f7472616e73616374696f6e0d0a616674657220696e73657274206f6e207075626c69632e7472616e73616374696f6e730d0a666f72206561636820726f7720657865637574652066756e6374696f6e207075626c69632e6f6e5f7472616e73616374696f6e5f6372656174656428290000017b2d2d20547269676765723a204e6f74696679206f6e20564950204368616e67650d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e6f6e5f7669705f7570646174656428290d0a72657475726e7320747269676765722061732024240d0a626567696e0d0a20206966204e45572e7669705f73746174757320213d204f4c442e7669705f737461747573207468656e0d0a20202020706572666f726d207075626c69632e6372656174655f6e6f74696669636174696f6e280d0a2020202020204e45572e69642c0d0a20202020202027564950272c0d0a202020202020275374617475732055706461746564272c0d0a20202020202027596f757220737461747573206973206e6f773a2027207c7c204e45572e7669705f7374617475730d0a20202020293b0d0a2020656e642069663b0d0a202072657475726e204e45573b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e65720000008263726561746520747269676765722074725f6f6e5f7669705f7570646174650d0a616674657220757064617465206f66207669705f737461747573206f6e207075626c69632e75736572730d0a666f72206561636820726f7720657865637574652066756e6374696f6e207075626c69632e6f6e5f7669705f757064617465642829000004082d2d2031312e205250433a20427579205649500d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e6275795f76697028705f757365725f696420757569642c20705f6974656d5f696420746578742c20705f74785f686173682074657874290d0a72657475726e7320766f69642061732024240d0a6465636c6172650d0a2020765f73746174757320746578743b0d0a2020765f6578706972657320626967696e743b0d0a626567696e0d0a20202d2d204c6f67696320746f206d6170206974656d5f696420746f207374617475730d0a2020696620705f6974656d5f6964203d20277669705f7374617475735f6c69666527207468656e0d0a20202020765f737461747573203a3d202753494e47554c4152495459273b0d0a20202020765f65787069726573203a3d206e756c6c3b0d0a2020656c73696620705f6974656d5f6964203d20277669705f6861727665737465725f376427207468656e0d0a20202020765f737461747573203a3d2027484152564553544552273b0d0a20202020765f65787069726573203a3d2028657874726163742865706f63682066726f6d206e6f772829293a3a626967696e74202b202837202a203234202a203630202a20363029293b0d0a2020656c73696620705f6974656d5f6964203d20277669705f636f756e63696c5f7365617427207468656e0d0a20202020765f737461747573203a3d2027434f554e43494c273b0d0a20202020765f65787069726573203a3d206e756c6c3b0d0a2020656c73650d0a20202020765f737461747573203a3d20274241534943273b0d0a20202020765f65787069726573203a3d2028657874726163742865706f63682066726f6d206e6f772829293a3a626967696e74202b20283234202a203630202a20363029293b0d0a2020656e642069663b0d0a0d0a2020757064617465207075626c69632e75736572730d0a2020736574207669705f737461747573203d20765f7374617475732c0d0a20207669705f657870697265735f6174203d20765f657870697265730d0a20207768657265206964203d20705f757365725f69643b0d0a0d0a20202d2d205265636f7264207472616e73616374696f6e0d0a2020696e7365727420696e746f207075626c69632e7472616e73616374696f6e732028757365725f69642c20616d6f756e742c20747970652c206d65746164617461290d0a202076616c7565732028705f757365725f69642c20302c202753484f50272c206a736f6e625f6275696c645f6f626a65637428276974656d5f6964272c20705f6974656d5f69642c202774785f68617368272c20705f74785f6861736829293b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572000001f32d2d205345454420444154413a205461736b730d0a696e7365727420696e746f207075626c69632e7461736b73202869642c207469746c652c207265776172642c20747970652c2069636f6e5f75726c2c20616374696f6e5f75726c292076616c7565730d0a28276461696c795f636865636b696e272c20274461696c792050726f746f636f6c2053796e63272c20313030302c20274441494c59272c202763616c656e6461725f69636f6e272c206e756c6c292c0d0a2827747769747465725f666f6c6c6f77272c2027466f6c6c6f7720436f6d6d616e64272c20323530302c2027534f4349414c272c2027747769747465725f69636f6e272c202768747470733a2f2f747769747465722e636f6d2f766f69645f736f6c737469636527292c0d0a28276a6f696e5f6368616e6e656c272c20274a6f696e2054686520436f7265272c20353030302c2027534f4349414c272c202774656c656772616d5f69636f6e272c202768747470733a2f2f742e6d652f766f69645f736f6c737469636527292c0d0a2827636f6e6e6563745f77616c6c6574272c20274c696e6b205175616e74756d2057616c6c6574272c2031303030302c2027504152544e4552272c202777616c6c65745f69636f6e272c206e756c6c290d0a6f6e20636f6e666c696374202869642920646f206e6f7468696e67000003ef2d2d2031322e205250433a205461702028416374697665204d696e696e67290d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e74617028705f757365725f696420757569642c20705f636f756e7420696e7465676572290d0a72657475726e73206a736f6e622061732024240d0a6465636c6172650d0a2020765f757365725f64617461206a736f6e623b0d0a2020765f656e657267795f636f7374206e756d65726963203a3d20323b202d2d20436f737420706572207461700d0a2020765f726577617264206e756d65726963203a3d20313b20202020202d2d2052657761726420706572207461700d0a2020765f746f74616c5f636f7374206e756d657269633b0d0a2020765f746f74616c5f726577617264206e756d657269633b0d0a626567696e0d0a20202d2d2056616c696461746520496e7075740d0a2020696620705f636f756e74203c2031206f7220705f636f756e74203e203530207468656e0d0a20202020726169736520657863657074696f6e2027496e76616c69642074617020636f756e74273b0d0a2020656e642069663b0d0a0d0a2020765f746f74616c5f636f7374203a3d20705f636f756e74202a20765f656e657267795f636f73743b0d0a2020765f746f74616c5f726577617264203a3d20705f636f756e74202a20765f7265776172643b0d0a0d0a20202d2d20436865636b20456e657267790d0a20206966206e6f7420657869737473202873656c65637420312066726f6d207075626c69632e7573657273207768657265206964203d20705f757365725f696420616e6420656e65726779203e3d20765f746f74616c5f636f737429207468656e0d0a20202020726169736520657863657074696f6e2027496e73756666696369656e7420656e65726779273b0d0a2020656e642069663b0d0a0d0a20202d2d2055706461746520557365720d0a2020757064617465207075626c69632e75736572730d0a202073657420656e65726779203d20656e65726779202d20765f746f74616c5f636f73742c0d0a202062616c616e6365203d2062616c616e6365202b20765f746f74616c5f7265776172640d0a20207768657265206964203d20705f757365725f69643b0d0a0d0a20202d2d2052657475726e207570646174656420757365720d0a202073656c65637420746f5f6a736f6e6228752e2a2920696e746f20765f757365725f646174612066726f6d207075626c69632e75736572732075207768657265206964203d20705f757365725f69643b0d0a202072657475726e20765f757365725f646174613b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572"}],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Sync"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42710","Message":"extension \"uuid-ossp\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"extension.c","Line":1791,"Routine":"CreateExtension","UnknownFields":null}
+NOTICE (42710): extension "uuid-ossp" already exists, skipping
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE EXTENSION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TRIGGER"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TRIGGER"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"INSERT 0 4"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"INSERT 0 1"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Applying migration 20251227213600_initial_schema.sql...
+2025/12/27 21:51:52 PG Send: {"Type":"Query","String":"RESET ALL"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"RESET"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Extended Schema for TMA Airdrop\r\n\r\n-- 1. BALANCES Table (Separate ledger if balance column in users is not enough, but we'll use it as a mirroring table or primary)\r\ncreate table if not exists public.balances (\r\n  user_id uuid primary key references public.users(id) on delete cascade,\r\n  amount numeric default 0,\r\n  updated_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 2. WITHDRAWALS Table\r\ncreate table if not exists public.withdrawals (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  user_id uuid references public.users(id) on delete cascade,\r\n  amount numeric not null,\r\n  status text default 'PENDING', -- 'PENDING', 'APPROVED', 'REJECTED', 'COMPLETED'\r\n  wallet_address text not null,\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null,\r\n  updated_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 3. ADMINS Table\r\ncreate table if not exists public.admins (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  user_id uuid references public.users(id) on delete cascade unique,\r\n  role text default 'MODERATOR', -- 'SUPERADMIN', 'MODERATOR', 'SUPPORT'\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 4. ADMIN_LOGS Table\r\ncreate table if not exists public.admin_logs (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  admin_id uuid references public.admins(id) on delete set null,\r\n  action text not null,\r\n  target_id text,\r\n  details jsonb,\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 5. ANTI_CHEAT_FLAGS Table\r\ncreate table if not exists public.anti_cheat_flags (\r\n  id uuid primary key default extensions.uuid_generate_v4(),\r\n  user_id uuid references public.users(id) on delete cascade,\r\n  reason text not null,\r\n  severity text default 'LOW', -- 'LOW', 'MEDIUM', 'HIGH', 'CRITICAL'\r\n  is_resolved boolean default false,\r\n  created_at timestamp with time zone default timezone('utc'::text, now()) not null\r\n)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 6. Indexes\r\ncreate index if not exists idx_withdrawals_user_id on public.withdrawals(user_id)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"create index if not exists idx_anti_cheat_user_id on public.anti_cheat_flags(user_id)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"create index if not exists idx_transactions_user_id on public.transactions(user_id)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 7. Enable RLS\r\nalter table public.users enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.balances enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.referrals enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.tasks enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.user_tasks enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.withdrawals enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.admins enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.admin_logs enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"alter table public.anti_cheat_flags enable row level security","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- 8. RLS Policies\r\n\r\n-- Users: can only see their own profile\r\ncreate policy \"Users can view own data\" on public.users\r\n  for select using (auth.uid() = id)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Balances: can only see their own balance\r\ncreate policy \"Users can view own balance\" on public.balances\r\n  for select using (auth.uid() = user_id)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Withdrawals: can only see their own withdrawals\r\ncreate policy \"Users can view own withdrawals\" on public.withdrawals\r\n  for select using (auth.uid() = user_id)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Tasks: everyone can see active tasks\r\ncreate policy \"Anyone can view active tasks\" on public.tasks\r\n  for select using (is_active = true)","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- Admins: only superadmins can view admin list? \r\n-- For now, let's say admins can see researchers\r\ncreate policy \"Admins can view admins\" on public.admins\r\n  for select using (exists (select 1 from public.admins a where a.user_id = auth.uid()))","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"-- RLS for Edge Functions (Service Role usually bypasses but good to have)\r\n-- We'll allow service_role to do everything, which is default.\r\n\r\n-- Trigger for syncing balances table with users table (optional but requested to have both)\r\ncreate or replace function public.sync_user_balance()\r\nreturns trigger as $$\r\nbegin\r\n  insert into public.balances (user_id, amount)\r\n  values (NEW.id, NEW.balance)\r\n  on conflict (user_id) do update\r\n  set amount = EXCLUDED.amount, updated_at = now();\r\n  return NEW;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"create trigger tr_sync_user_balance\r\nafter insert or update of balance on public.users\r\nfor each row execute function public.sync_user_balance()","ParameterOIDs":null}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Parse","Name":"","Query":"INSERT INTO supabase_migrations.schema_migrations(version, name, statements) VALUES($1, $2, $3)","ParameterOIDs":[25,25,1009]}
+2025/12/27 21:51:52 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":[0,0,1],"Parameters":[{"text":"20251227213600"},{"text":"initial_schema"},{"binary":"0000000100000000000000190000001800000001000001952d2d20457874656e64656420536368656d6120666f7220544d412041697264726f700d0a0d0a2d2d20312e2042414c414e434553205461626c6520285365706172617465206c65646765722069662062616c616e636520636f6c756d6e20696e207573657273206973206e6f7420656e6f7567682c20627574207765276c6c207573652069742061732061206d6972726f72696e67207461626c65206f72207072696d617279290d0a637265617465207461626c65206966206e6f7420657869737473207075626c69632e62616c616e63657320280d0a2020757365725f69642075756964207072696d617279206b6579207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a2020616d6f756e74206e756d657269632064656661756c7420302c0d0a2020757064617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a29000002042d2d20322e205749544844524157414c53205461626c650d0a637265617465207461626c65206966206e6f7420657869737473207075626c69632e7769746864726177616c7320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a2020757365725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a2020616d6f756e74206e756d65726963206e6f74206e756c6c2c0d0a202073746174757320746578742064656661756c74202750454e44494e47272c202d2d202750454e44494e47272c2027415050524f564544272c202752454a4543544544272c2027434f4d504c45544544270d0a202077616c6c65745f616464726573732074657874206e6f74206e756c6c2c0d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c2c0d0a2020757064617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a29000001642d2d20332e2041444d494e53205461626c650d0a637265617465207461626c65206966206e6f7420657869737473207075626c69632e61646d696e7320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a2020757365725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c657465206361736361646520756e697175652c0d0a2020726f6c6520746578742064656661756c7420274d4f44455241544f52272c202d2d2027535550455241444d494e272c20274d4f44455241544f52272c2027535550504f5254270d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a290000015c2d2d20342e2041444d494e5f4c4f4753205461626c650d0a637265617465207461626c65206966206e6f7420657869737473207075626c69632e61646d696e5f6c6f677320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a202061646d696e5f69642075756964207265666572656e636573207075626c69632e61646d696e7328696429206f6e2064656c65746520736574206e756c6c2c0d0a2020616374696f6e2074657874206e6f74206e756c6c2c0d0a20207461726765745f696420746578742c0d0a202064657461696c73206a736f6e622c0d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a29000001ad2d2d20352e20414e54495f43484541545f464c414753205461626c650d0a637265617465207461626c65206966206e6f7420657869737473207075626c69632e616e74695f63686561745f666c61677320280d0a202069642075756964207072696d617279206b65792064656661756c7420657874656e73696f6e732e757569645f67656e65726174655f763428292c0d0a2020757365725f69642075756964207265666572656e636573207075626c69632e757365727328696429206f6e2064656c65746520636173636164652c0d0a2020726561736f6e2074657874206e6f74206e756c6c2c0d0a2020736576657269747920746578742064656661756c7420274c4f57272c202d2d20274c4f57272c20274d454449554d272c202748494748272c2027435249544943414c270d0a202069735f7265736f6c76656420626f6f6c65616e2064656661756c742066616c73652c0d0a2020637265617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c742074696d657a6f6e652827757463273a3a746578742c206e6f77282929206e6f74206e756c6c0d0a29000000602d2d20362e20496e64657865730d0a63726561746520696e646578206966206e6f7420657869737473206964785f7769746864726177616c735f757365725f6964206f6e207075626c69632e7769746864726177616c7328757365725f6964290000005563726561746520696e646578206966206e6f7420657869737473206964785f616e74695f63686561745f757365725f6964206f6e207075626c69632e616e74695f63686561745f666c61677328757365725f6964290000005363726561746520696e646578206966206e6f7420657869737473206964785f7472616e73616374696f6e735f757365725f6964206f6e207075626c69632e7472616e73616374696f6e7328757365725f696429000000442d2d20372e20456e61626c6520524c530d0a616c746572207461626c65207075626c69632e757365727320656e61626c6520726f77206c6576656c20736563757269747900000035616c746572207461626c65207075626c69632e62616c616e63657320656e61626c6520726f77206c6576656c20736563757269747900000036616c746572207461626c65207075626c69632e726566657272616c7320656e61626c6520726f77206c6576656c20736563757269747900000032616c746572207461626c65207075626c69632e7461736b7320656e61626c6520726f77206c6576656c20736563757269747900000037616c746572207461626c65207075626c69632e757365725f7461736b7320656e61626c6520726f77206c6576656c20736563757269747900000038616c746572207461626c65207075626c69632e7769746864726177616c7320656e61626c6520726f77206c6576656c20736563757269747900000033616c746572207461626c65207075626c69632e61646d696e7320656e61626c6520726f77206c6576656c20736563757269747900000037616c746572207461626c65207075626c69632e61646d696e5f6c6f677320656e61626c6520726f77206c6576656c2073656375726974790000003d616c746572207461626c65207075626c69632e616e74695f63686561745f666c61677320656e61626c6520726f77206c6576656c2073656375726974790000009d2d2d20382e20524c5320506f6c69636965730d0a0d0a2d2d2055736572733a2063616e206f6e6c7920736565207468656972206f776e2070726f66696c650d0a63726561746520706f6c696379202255736572732063616e2076696577206f776e206461746122206f6e207075626c69632e75736572730d0a2020666f722073656c656374207573696e672028617574682e7569642829203d20696429000000952d2d2042616c616e6365733a2063616e206f6e6c7920736565207468656972206f776e2062616c616e63650d0a63726561746520706f6c696379202255736572732063616e2076696577206f776e2062616c616e636522206f6e207075626c69632e62616c616e6365730d0a2020666f722073656c656374207573696e672028617574682e7569642829203d20757365725f696429000000a32d2d205769746864726177616c733a2063616e206f6e6c7920736565207468656972206f776e207769746864726177616c730d0a63726561746520706f6c696379202255736572732063616e2076696577206f776e207769746864726177616c7322206f6e207075626c69632e7769746864726177616c730d0a2020666f722073656c656374207573696e672028617574682e7569642829203d20757365725f6964290000008c2d2d205461736b733a2065766572796f6e652063616e2073656520616374697665207461736b730d0a63726561746520706f6c6963792022416e796f6e652063616e207669657720616374697665207461736b7322206f6e207075626c69632e7461736b730d0a2020666f722073656c656374207573696e67202869735f616374697665203d207472756529000000f62d2d2041646d696e733a206f6e6c7920737570657261646d696e732063616e20766965772061646d696e206c6973743f200d0a2d2d20466f72206e6f772c206c65742773207361792061646d696e732063616e207365652072657365617263686572730d0a63726561746520706f6c696379202241646d696e732063616e20766965772061646d696e7322206f6e207075626c69632e61646d696e730d0a2020666f722073656c656374207573696e672028657869737473202873656c65637420312066726f6d207075626c69632e61646d696e73206120776865726520612e757365725f6964203d20617574682e75696428292929000002242d2d20524c5320666f7220456467652046756e6374696f6e7320285365727669636520526f6c6520757375616c6c792062797061737365732062757420676f6f6420746f2068617665290d0a2d2d205765276c6c20616c6c6f7720736572766963655f726f6c6520746f20646f2065766572797468696e672c2077686963682069732064656661756c742e0d0a0d0a2d2d205472696767657220666f722073796e63696e672062616c616e636573207461626c652077697468207573657273207461626c6520286f7074696f6e616c206275742072657175657374656420746f206861766520626f7468290d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e73796e635f757365725f62616c616e636528290d0a72657475726e7320747269676765722061732024240d0a626567696e0d0a2020696e7365727420696e746f207075626c69632e62616c616e6365732028757365725f69642c20616d6f756e74290d0a202076616c75657320284e45572e69642c204e45572e62616c616e6365290d0a20206f6e20636f6e666c6963742028757365725f69642920646f207570646174650d0a202073657420616d6f756e74203d204558434c554445442e616d6f756e742c20757064617465645f6174203d206e6f7728293b0d0a202072657475726e204e45573b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e65720000009063726561746520747269676765722074725f73796e635f757365725f62616c616e63650d0a616674657220696e73657274206f7220757064617465206f662062616c616e6365206f6e207075626c69632e75736572730d0a666f72206561636820726f7720657865637574652066756e6374696f6e207075626c69632e73796e635f757365725f62616c616e63652829"}],"ResultFormatCodes":[]}
+2025/12/27 21:51:52 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 21:51:52 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 21:51:52 PG Send: {"Type":"Sync"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE INDEX"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE INDEX"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE INDEX"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TRIGGER"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"BindComplete"}
+2025/12/27 21:51:52 PG Recv: {"Type":"NoData"}
+2025/12/27 21:51:52 PG Recv: {"Type":"CommandComplete","CommandTag":"INSERT 0 1"}
+2025/12/27 21:51:52 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Finished supabase db push.

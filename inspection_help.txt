@@ -1,0 +1,2 @@
+unknown command "inspection" for "supabase"
+Try rerunning the command with --debug to troubleshoot the error.

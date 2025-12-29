@@ -1,0 +1,166 @@
+open supabase\.temp\profile: The system cannot find the file specified.
+Loading project ref from file: supabase\.temp\project-ref
+Using connection pooler: postgresql://postgres.emncrcxmrttdrkojbtci@aws-1-eu-west-1.pooler.supabase.com:5432/postgres
+Initialising login role...
+Using access token for profile: supabase
+Supabase CLI 2.70.5
+Using profile: supabase (supabase.co)
+Connecting to remote database...
+2025/12/27 22:07:12 PG Send: {"Type":"StartupMessage","ProtocolVersion":196608,"Parameters":{"database":"postgres","user":"cli_login_postgres.emncrcxmrttdrkojbtci"}}
+2025/12/27 22:07:12 PG Recv: {"Type":"AuthenticationSASL","AuthMechanisms":["SCRAM-SHA-256"]}
+2025/12/27 22:07:12 PG Send: {"Type":"SASLInitialResponse","AuthMechanism":"SCRAM-SHA-256","Data":"n,,n=,r=VCavO4CBCxW683CwM8WHx+30"}
+2025/12/27 22:07:12 PG Recv: {"Type":"AuthenticationSASLContinue","Data":"r=VCavO4CBCxW683CwM8WHx+30RUtxUXFWVmVQS3dVSDJuSmFXZElDT291YXZFRw==,s=6EPNwVhNmi2BAa6oJuh+Uw==,i=4096"}
+2025/12/27 22:07:12 PG Send: {"Type":"SASLResponse","Data":"c=biws,r=VCavO4CBCxW683CwM8WHx+30RUtxUXFWVmVQS3dVSDJuSmFXZElDT291YXZFRw==,p=BK6jmFYuBQpygWEBanFG08LPFTiewc0A6TbVJmW//YI="}
+2025/12/27 22:07:12 PG Recv: {"Type":"AuthenticationSASLFinal","Data":"v=N5Gy+SlTzccx1M5I5ozzPRe0mJYe/TGEULanucj6w6Y="}
+2025/12/27 22:07:12 PG Recv: {"Type":"AuthenticationOK"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"DateStyle","Value":"ISO, MDY"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"IntervalStyle","Value":"postgres"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"TimeZone","Value":"UTC"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"application_name","Value":"Supavisor"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"client_encoding","Value":"UTF8"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"default_transaction_read_only","Value":"off"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"in_hot_standby","Value":"off"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"integer_datetimes","Value":"on"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"is_superuser","Value":"off"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"scram_iterations","Value":"4096"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"server_encoding","Value":"UTF8"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"server_version","Value":"17.6"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"session_authorization","Value":"cli_login_postgres"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterStatus","Name":"standard_conforming_strings","Value":"on"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BackendKeyData","ProcessID":47598247,"SecretKey":2487895802}
+2025/12/27 22:07:12 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 22:07:12 PG Send: {"Type":"Query","String":"SET SESSION ROLE postgres"}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"SET"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 22:07:12 PG Send: {"Type":"Parse","Name":"lrupsc_1_0","Query":"SELECT version FROM supabase_migrations.schema_migrations ORDER BY version","ParameterOIDs":null}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"S","Name":"lrupsc_1_0"}
+2025/12/27 22:07:12 PG Send: {"Type":"Sync"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParameterDescription","ParameterOIDs":[]}
+2025/12/27 22:07:12 PG Recv: {"Type":"RowDescription","Fields":[{"Name":"version","TableOID":25467,"TableAttributeNumber":1,"DataTypeOID":25,"DataTypeSize":-1,"TypeModifier":-1,"Format":0}]}
+2025/12/27 22:07:12 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 22:07:12 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"lrupsc_1_0","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[0]}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:12 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:12 PG Send: {"Type":"Sync"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"RowDescription","Fields":[{"Name":"version","TableOID":25467,"TableAttributeNumber":1,"DataTypeOID":25,"DataTypeSize":-1,"TypeModifier":-1,"Format":0}]}
+2025/12/27 22:07:12 PG Recv: {"Type":"DataRow","Values":[{"text":"20250101000000"}]}
+2025/12/27 22:07:12 PG Recv: {"Type":"DataRow","Values":[{"text":"20251227213600"}]}
+2025/12/27 22:07:12 PG Recv: {"Type":"DataRow","Values":[{"text":"20251227220000"}]}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"SELECT 3"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Do you want to push these migrations to the remote database?
+ ΓÇó 20251227220500_production_sync.sql
+
+ [Y/n] y
+2025/12/27 22:07:12 PG Send: {"Type":"Parse","Name":"","Query":"SET lock_timeout = '4s'","ParameterOIDs":null}
+2025/12/27 22:07:12 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:12 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:12 PG Send: {"Type":"Parse","Name":"","Query":"CREATE SCHEMA IF NOT EXISTS supabase_migrations","ParameterOIDs":null}
+2025/12/27 22:07:12 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:12 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:12 PG Send: {"Type":"Parse","Name":"","Query":"CREATE TABLE IF NOT EXISTS supabase_migrations.schema_migrations (version text NOT NULL PRIMARY KEY)","ParameterOIDs":null}
+2025/12/27 22:07:12 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:12 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:12 PG Send: {"Type":"Parse","Name":"","Query":"ALTER TABLE supabase_migrations.schema_migrations ADD COLUMN IF NOT EXISTS statements text[]","ParameterOIDs":null}
+2025/12/27 22:07:12 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:12 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:12 PG Send: {"Type":"Parse","Name":"","Query":"ALTER TABLE supabase_migrations.schema_migrations ADD COLUMN IF NOT EXISTS name text","ParameterOIDs":null}
+2025/12/27 22:07:12 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:12 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:12 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:12 PG Send: {"Type":"Sync"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"SET"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:12 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42P06","Message":"schema \"supabase_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"schemacmds.c","Line":132,"Routine":"CreateSchemaCommand","UnknownFields":null}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE SCHEMA"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:12 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42P07","Message":"relation \"schema_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"parse_utilcmd.c","Line":207,"Routine":"transformCreateStmt","UnknownFields":null}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:12 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42701","Message":"column \"statements\" of relation \"schema_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"tablecmds.c","Line":7471,"Routine":"check_for_column_name_collision","UnknownFields":null}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:12 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:12 PG Recv: {"Severity":"NOTICE","SeverityUnlocalized":"NOTICE","Code":"42701","Message":"column \"name\" of relation \"schema_migrations\" already exists, skipping","Detail":"","Hint":"","Position":0,"InternalPosition":0,"InternalQuery":"","Where":"","SchemaName":"","TableName":"","ColumnName":"","DataTypeName":"","ConstraintName":"","File":"tablecmds.c","Line":7471,"Routine":"check_for_column_name_collision","UnknownFields":null}
+2025/12/27 22:07:12 PG Recv: {"Type":"CommandComplete","CommandTag":"ALTER TABLE"}
+2025/12/27 22:07:12 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Applying migration 20251227220500_production_sync.sql...
+2025/12/27 22:07:12 PG Send: {"Type":"Query","String":"RESET ALL"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"RESET"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"-- Final Production Hardening \u0026 Security Sync\r\n\r\n-- 1. Hardened Start Mining (Add safety checks)\r\ncreate or replace function public.start_mining(p_user_id uuid)\r\nreturns jsonb as $$\r\ndeclare\r\n  v_user_data jsonb;\r\n  v_is_banned boolean;\r\n  v_risk_score integer;\r\nbegin\r\n  select is_banned, risk_score into v_is_banned, v_risk_score from public.users where id = p_user_id;\r\n  \r\n  if v_is_banned then raise exception 'Access denied: Banned'; end if;\r\n  if v_risk_score \u003e= 100 then raise exception 'Access denied: Suspicious activity'; end if;\r\n\r\n  update public.users\r\n  set mining_active = true,\r\n      mining_end_time = (extract(epoch from now())::bigint + (4 * 60 * 60)), -- 4 hours\r\n      claimable_amount = 0,\r\n      last_mining_sync = extract(epoch from now())::bigint,\r\n      updated_at = now()\r\n  where id = p_user_id and mining_active = false;\r\n  \r\n  select to_jsonb(u.*) into v_user_data from public.users u where id = p_user_id;\r\n  return v_user_data;\r\nend;\r\n$$ language plpgsql security definer","ParameterOIDs":null}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"-- 2. Enhanced RLS for Admins (Use JWT metadata or role column)\r\n-- Allow admins to see everything\r\ncreate policy \"Admins can view everything\" on public.users\r\n  for select using (exists (select 1 from public.admins a where a.user_id = auth.uid()))","ParameterOIDs":null}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"create policy \"Admins can update users\" on public.users\r\n  for update using (exists (select 1 from public.admins a where a.user_id = auth.uid() and a.role in ('SUPERADMIN', 'ADMIN')))","ParameterOIDs":null}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"-- 3. Maintenance Logic (Global Config in DB)\r\ncreate table if not exists public.game_settings (\r\n  key text primary key,\r\n  value jsonb,\r\n  updated_at timestamp with time zone default now()\r\n)","ParameterOIDs":null}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"insert into public.game_settings (key, value)\r\nvalues \r\n  ('maintenance_mode', 'false'::jsonb),\r\n  ('withdrawals_enabled', 'true'::jsonb),\r\n  ('rewards_enabled', 'true'::jsonb),\r\n  ('mining_rate', '1.0'::jsonb)\r\non conflict (key) do nothing","ParameterOIDs":null}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"-- 4. Set first admin (Telegram ID of the owner if known)\r\n-- Replace 12345678 with actual Telegram ID\r\n-- UPDATE public.admins SET role = 'SUPERADMIN' WHERE user_id IN (SELECT id FROM public.users WHERE telegram_id = ...);","ParameterOIDs":null}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":null,"Parameters":[],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Parse","Name":"","Query":"INSERT INTO supabase_migrations.schema_migrations(version, name, statements) VALUES($1, $2, $3)","ParameterOIDs":[25,25,1009]}
+2025/12/27 22:07:13 PG Send: {"Type":"Bind","DestinationPortal":"","PreparedStatement":"","ParameterFormatCodes":[0,0,1],"Parameters":[{"text":"20251227220500"},{"text":"production_sync"},{"binary":"0000000100000000000000190000000600000001000003ec2d2d2046696e616c2050726f64756374696f6e2048617264656e696e6720262053656375726974792053796e630d0a0d0a2d2d20312e2048617264656e6564205374617274204d696e696e6720284164642073616665747920636865636b73290d0a637265617465206f72207265706c6163652066756e6374696f6e207075626c69632e73746172745f6d696e696e6728705f757365725f69642075756964290d0a72657475726e73206a736f6e622061732024240d0a6465636c6172650d0a2020765f757365725f64617461206a736f6e623b0d0a2020765f69735f62616e6e656420626f6f6c65616e3b0d0a2020765f7269736b5f73636f726520696e74656765723b0d0a626567696e0d0a202073656c6563742069735f62616e6e65642c207269736b5f73636f726520696e746f20765f69735f62616e6e65642c20765f7269736b5f73636f72652066726f6d207075626c69632e7573657273207768657265206964203d20705f757365725f69643b0d0a20200d0a2020696620765f69735f62616e6e6564207468656e20726169736520657863657074696f6e20274163636573732064656e6965643a2042616e6e6564273b20656e642069663b0d0a2020696620765f7269736b5f73636f7265203e3d20313030207468656e20726169736520657863657074696f6e20274163636573732064656e6965643a20537573706963696f7573206163746976697479273b20656e642069663b0d0a0d0a2020757064617465207075626c69632e75736572730d0a2020736574206d696e696e675f616374697665203d20747275652c0d0a2020202020206d696e696e675f656e645f74696d65203d2028657874726163742865706f63682066726f6d206e6f772829293a3a626967696e74202b202834202a203630202a20363029292c202d2d203420686f7572730d0a202020202020636c61696d61626c655f616d6f756e74203d20302c0d0a2020202020206c6173745f6d696e696e675f73796e63203d20657874726163742865706f63682066726f6d206e6f772829293a3a626967696e742c0d0a202020202020757064617465645f6174203d206e6f7728290d0a20207768657265206964203d20705f757365725f696420616e64206d696e696e675f616374697665203d2066616c73653b0d0a20200d0a202073656c65637420746f5f6a736f6e6228752e2a2920696e746f20765f757365725f646174612066726f6d207075626c69632e75736572732075207768657265206964203d20705f757365725f69643b0d0a202072657475726e20765f757365725f646174613b0d0a656e643b0d0a2424206c616e677561676520706c706773716c20736563757269747920646566696e6572000000f82d2d20322e20456e68616e63656420524c5320666f722041646d696e732028557365204a5754206d65746164617461206f7220726f6c6520636f6c756d6e290d0a2d2d20416c6c6f772061646d696e7320746f207365652065766572797468696e670d0a63726561746520706f6c696379202241646d696e732063616e20766965772065766572797468696e6722206f6e207075626c69632e75736572730d0a2020666f722073656c656374207573696e672028657869737473202873656c65637420312066726f6d207075626c69632e61646d696e73206120776865726520612e757365725f6964203d20617574682e75696428292929000000b763726561746520706f6c696379202241646d696e732063616e2075706461746520757365727322206f6e207075626c69632e75736572730d0a2020666f7220757064617465207573696e672028657869737473202873656c65637420312066726f6d207075626c69632e61646d696e73206120776865726520612e757365725f6964203d20617574682e756964282920616e6420612e726f6c6520696e202827535550455241444d494e272c202741444d494e27292929000000c12d2d20332e204d61696e74656e616e6365204c6f6769632028476c6f62616c20436f6e66696720696e204442290d0a637265617465207461626c65206966206e6f7420657869737473207075626c69632e67616d655f73657474696e677320280d0a20206b65792074657874207072696d617279206b65792c0d0a202076616c7565206a736f6e622c0d0a2020757064617465645f61742074696d657374616d7020776974682074696d65207a6f6e652064656661756c74206e6f7728290d0a29000000f0696e7365727420696e746f207075626c69632e67616d655f73657474696e677320286b65792c2076616c7565290d0a76616c756573200d0a202028276d61696e74656e616e63655f6d6f6465272c202766616c7365273a3a6a736f6e62292c0d0a202028277769746864726177616c735f656e61626c6564272c202774727565273a3a6a736f6e62292c0d0a20202827726577617264735f656e61626c6564272c202774727565273a3a6a736f6e62292c0d0a202028276d696e696e675f72617465272c2027312e30273a3a6a736f6e62290d0a6f6e20636f6e666c69637420286b65792920646f206e6f7468696e67000000df2d2d20342e205365742066697273742061646d696e202854656c656772616d204944206f6620746865206f776e6572206966206b6e6f776e290d0a2d2d205265706c61636520313233343536373820776974682061637475616c2054656c656772616d2049440d0a2d2d20555044415445207075626c69632e61646d696e732053455420726f6c65203d2027535550455241444d494e2720574845524520757365725f696420494e202853454c4543542069642046524f4d207075626c69632e75736572732057484552452074656c656772616d5f6964203d202e2e2e293b"}],"ResultFormatCodes":[]}
+2025/12/27 22:07:13 PG Send: {"Type":"Describe","ObjectType":"P","Name":""}
+2025/12/27 22:07:13 PG Send: {"Type":"Execute","Portal":"","MaxRows":0}
+2025/12/27 22:07:13 PG Send: {"Type":"Sync"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE FUNCTION"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE POLICY"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"CREATE TABLE"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"INSERT 0 4"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"EmptyQueryResponse"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ParseComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"BindComplete"}
+2025/12/27 22:07:13 PG Recv: {"Type":"NoData"}
+2025/12/27 22:07:13 PG Recv: {"Type":"CommandComplete","CommandTag":"INSERT 0 1"}
+2025/12/27 22:07:13 PG Recv: {"Type":"ReadyForQuery","TxStatus":"I"}
+Finished supabase db push.
+2025/12/27 22:07:13 PG Send: {"Type":"Terminate"}

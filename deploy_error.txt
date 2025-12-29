@@ -1,0 +1,12 @@
+open supabase\.temp\profile: The system cannot find the file specified.
+Using access token for profile: supabase
+Loading project ref from flag: emncrcxmrttdrkojbtci
+Supabase CLI 2.70.5
+Using profile: supabase (supabase.co)
+WARNING: Docker is not running
+Using access token for profile: supabase
+2025/12/27 21:52:33 HTTP POST: https://api.supabase.com/v1/projects/emncrcxmrttdrkojbtci/functions/deploy?slug=ban_user
+Uploading asset (ban_user): supabase/functions/ban_user/deno.json
+Uploading asset (ban_user): supabase/functions/ban_user/index.ts
+Deployed Functions on project emncrcxmrttdrkojbtci: ban_user
+You can inspect your deployment in the Dashboard: https://supabase.com/dashboard/project/emncrcxmrttdrkojbtci/functions
