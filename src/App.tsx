@@ -28,7 +28,7 @@ import { NotificationProvider } from './features/notifications/NotificationConte
 
 import './index.css';
 
-const MANIFEST_URL = import.meta.env.VITE_TON_MANIFEST_URL || '';
+const MANIFEST_URL = import.meta.env.VITE_TON_MANIFEST_URL || 'https://flux-airdrop.vercel.app/tonconnect-manifest.json';
 
 function GameApp() {
   const [currentView, setView] = useState<ViewState>(ViewState.HOME);
